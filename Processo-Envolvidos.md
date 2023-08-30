@@ -1,3 +1,3 @@
 Todos os processo envolvidos:
 
-![](Processo de Contratação do Serviço.drawio.png)
+![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/Processo%20de%20Contrata%C3%A7%C3%A3o%20do%20Servi%C3%A7o.drawio.png?raw=true)
