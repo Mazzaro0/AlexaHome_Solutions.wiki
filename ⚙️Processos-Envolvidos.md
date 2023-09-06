@@ -1,4 +1,4 @@
-# Cadastro do Cliente no aplicativo:
+# Cadastro do Cliente no Aplicativo:
 
 
 # Contato do Cliente com a empresa e atuação do Consultor N1:
