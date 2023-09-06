@@ -1,1 +1,1 @@
-![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/Logo%20AlexaHome.png)
+.
