@@ -1,1 +1,0 @@
-![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/ConsultorN2%2Bcliente.png)
