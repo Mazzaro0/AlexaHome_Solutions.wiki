@@ -7,6 +7,7 @@
 * Consulta informações do seu agendamento;
 * Solicita o cancelamento ou alteração do agendamento;
 * Aprova/Reprova o orçamento;
+* Aprova/Reprova o teste;
 * Faz o pagamento;
 * Avalia o chamado.
 
@@ -20,3 +21,4 @@
 ## Consultor N2
 * Recebe as informações técnicas;
 * Atua sobre o chamado;
+* Envia teste para cliente avaliar;
