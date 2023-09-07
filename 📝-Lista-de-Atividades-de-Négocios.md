@@ -21,4 +21,3 @@
 ## Consultor N2
 * Recebe as informações técnicas;
 * Atua sobre o chamado;
-* Envia teste para cliente avaliar;
