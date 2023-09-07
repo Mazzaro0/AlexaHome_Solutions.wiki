@@ -20,4 +20,4 @@
 
 # Consultor N2
 * Recebe as informações técnicas;
-* Atua sobre o chamado;
+* Atua sobre o chamado.
