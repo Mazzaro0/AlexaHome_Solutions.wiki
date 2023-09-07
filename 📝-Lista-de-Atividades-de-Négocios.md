@@ -1,5 +1,5 @@
 # Cliente
-***
+
 * Faz o cadastro na plataforma, informando dados pessoais, financeiros e de residência;
 * Realiza a abertura do chamado;
 * Informa qual tipo de programa deseja que a Alexa execute em sua residência;
@@ -14,11 +14,9 @@
 ***
 # Consultor N1
 
-***
 AA
 
 ***
 ## Consultor N2
 
-***
 A
