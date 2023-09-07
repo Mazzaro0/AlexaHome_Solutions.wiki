@@ -1,8 +1,8 @@
-# Giovanna Borges Tamagnini 
+# 🙋‍♀️ Giovanna Borges Tamagnini 
 ## RA: 22.221.016-3
 
-# Giulliano Mazzaro de Camargo
+# 🙋‍♂️ Giulliano Mazzaro de Camargo
 ## RA: 22.121.024-8
 
-# Thiago Ayres Kimura
+# 🙋‍♂️ Thiago Ayres Kimura
 ## RA: 22.221.045-2
