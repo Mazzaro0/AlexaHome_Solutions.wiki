@@ -15,8 +15,8 @@
 * Analisa o chamado;
 * Realiza um agendamento junto ao cliente;
 * Envia o orçamento para o cliente;
-* Encaminha as especificações técnica para o Consultor N2.
+* Encaminha as informações técnica para o Consultor N2.
 
 ## Consultor N2
-
-A
+* Recebe as informações técnicas;
+* Atua sobre o chamado;
