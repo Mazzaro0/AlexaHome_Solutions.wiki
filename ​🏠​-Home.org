@@ -6,4 +6,4 @@ A empresa tem foco em facilitar o dia a dia do cliente, dessa forma, o objetivo 
 
 Para usufruir do aplicativo, basta baixá-lo e abrir um chamado que será atendido o mais rápido possível.
 
-![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/alexa_logo.png)
+[[https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/alexa_logo.png]]
