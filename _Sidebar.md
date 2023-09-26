@@ -4,6 +4,7 @@
     + [Caso de Uso 01 Realizar Cadastro](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Caso-de-Uso-01-%E2%80%90-Realizar-Cadastro)
     + [Caso de Uso 02 Logar](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Caso-de-Uso-02-%E2%80%90-Logar)
     + [Caso de Uso 03 Logar](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Caso-de-Uso-03-%E2%80%90-Agendamento)
+    + [Caso de Uso 04 Logar](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Caso-de-Uso-04-%E2%80%90-Or%C3%A7amento/_edit)
 
 
 
