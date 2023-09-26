@@ -1,4 +1,4 @@
-|  | CDU02 - Agendamento |
+|  | CDU03 - Agendamento |
 | --- | --- |
 | Atores | Cliente |
 | Sumário | Cliente entra na aba de agendamentos, onde é uma agenda online em que aparece todos horários disponíveis. Essa agenda, por ser online, mostra simultaneamente outros agendamentos de outros clientes, para que não haja confusão nos horários.   |
