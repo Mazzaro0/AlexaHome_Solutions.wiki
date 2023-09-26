@@ -1,4 +1,4 @@
-|  | CDU03 - Orçamento |
+|  | CDU04 - Orçamento |
 | --- | --- |
 | Atores | Cliente e Consultor N1 |
 | Sumário | Após o Consultor N1 fazer um orçamento para o cliente em uma planilha explicando todos os gastos do projeto, o cliente recebe essa planilha na aba de orçamento pelo aplicativo, onde lá mesmo ele pode aceitar ou recusar a oferta. |
