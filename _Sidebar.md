@@ -7,3 +7,4 @@
     + [🏷️Especificação CDU04 | Orçamento](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Caso-de-Uso-04-%E2%80%90-Or%C3%A7amento/_edit)
     + [🏷️Especificação CDU05 | Tarefa](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especifica%C3%A7%C3%A3o-CDU05-%7C-Pagamento)
     + [🏷️Especificação CDU06 | Correção](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especifica%C3%A7%C3%A3o-CDU06-%7C-Corre%C3%A7%C3%A3o)
++ [📃Casos de Uso - Diagrama](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Casos-de-Uso)
