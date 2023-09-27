@@ -1,4 +1,4 @@
-|  | CDU01 - Realizar Cadastro |
+|  | CDU05 - Tarefa |
 | --- | --- |
 | Atores | Cliente |
 | Sumário | Cliente realiza o pagamento após aceitar o orçamento, podendo ser feito por cartão de crédito, boleto ou PIX. |
