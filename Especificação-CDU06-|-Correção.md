@@ -1,4 +1,4 @@
-|  | CDU01 - Realizar Cadastro |
+|  | CDU06 - Correção |
 | --- | --- |
 | Atores | Cliente e AlexaHome Solutions |
 | Sumário | Este caso de uso é opcional. Caso o cliente não tenha gostado de algum detalhe após a instalação do projeto em sua casa, ele pode solicitar uma correção, onde explica o motivo e pede para ser corrigido. AlexaHome Solutions deverá concertar o problema com prioridade. |
