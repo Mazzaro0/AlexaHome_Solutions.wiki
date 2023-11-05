@@ -1,1 +1,1 @@
-teste
+![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/Diagrama/Diagrama%20Dominio.drawio.png)
