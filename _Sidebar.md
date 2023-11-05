@@ -1,6 +1,4 @@
-
-<img ![image](https://github.com/Mazzaro0/AlexaHome_Solutions/assets/90659013/612b696a-f1bf-4106-9abf-981fc290ca09) width="30" height="50"/img>
-AlexaHome Solution 
+💻 AlexaHome Solution 
 ***
 + [⚙️Processos Envolvidos](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/%E2%9A%99%EF%B8%8FProcessos-Envolvidos)
 + [📃Casos de Uso - Diagrama](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Casos-de-Uso)
