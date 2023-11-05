@@ -5,7 +5,7 @@
 | Pré-Condições | Cliente estar cadastrado no aplicativo |
 | Pós-Condições | Permite que o cliente abra um chamado solicitando atendimento |
 ***
-# Fluxo Principal
+##  Fluxo Principal
 1. Cliente clica em Logar
 2. O sistema abre para uma tela solicitando que o cliente informe seu login e senha 
 3. Cliente informa seu login e sua senha de acesso 
