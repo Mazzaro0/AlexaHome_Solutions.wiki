@@ -1,6 +1,6 @@
 # Cadastro do Cliente no Aplicativo:
 
-![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/Cadastrodeusuario.png)
+![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/Diagrama/Cadastrodeusuario.png)
 
 # Contato do Cliente com a empresa e atuação do Consultor N1:
 
