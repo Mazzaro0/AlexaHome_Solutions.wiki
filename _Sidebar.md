@@ -6,7 +6,7 @@
 + [✍️ Lista de Atividades de Negócios](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/%F0%9F%93%9D-Lista-de-Atividades-de-N%C3%A9gocios)
 ***
 + [📃 Casos de Uso - Diagrama](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Casos-de-Uso)
-***
+
     + [🏷️Especificação CDU01 | Cadastro](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especifica%C3%A7%C3%A3o-CDU01-%7C-Realizar-Cadastro)
     + [🏷️Especificação CDU02 | Logar](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especifica%C3%A7%C3%A3o-CDU02-%7C-Logar)
     + [🏷️Especificação CDU03 | Abre um chamado](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especifica%C3%A7%C3%A3o-CDU03-%7C-Abre-um-Chamado)
