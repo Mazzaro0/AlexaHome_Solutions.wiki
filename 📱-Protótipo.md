@@ -4,6 +4,9 @@
 # Cadastro de Usuário
 ![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/Image/App/Cadastro.png)
 ***
+# Menu
+![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/Image/App/Menu.png)
+***
 # Abertura de Chamado
 ![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/Image/App/Chamado.png)
 ***
