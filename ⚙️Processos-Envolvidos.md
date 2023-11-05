@@ -8,4 +8,4 @@
 
 # Atuação do Consultor N2 no chamado:
 
-![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/ConsultorN2%2Bcliente.png)
+![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/Diagrama/ConsultorN2%2Bcliente.png)
