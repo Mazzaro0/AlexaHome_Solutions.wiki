@@ -1,16 +1,14 @@
 # Cliente
 
-* Faz o cadastro na plataforma, informando dados pessoais, financeiros e de residência;
+* Realiza o cadastro na plataforma, informa os dados pessoais, endereço e cartão de crédito;
 * Realiza a abertura do chamado;
 * Informa qual tipo de programa deseja que a Alexa execute em sua residência;
 * Realiza um agendamento junto ao consultor;
-* Consulta informações do seu agendamento;
-* Solicita o cancelamento ou alteração do agendamento;
+* Solicita alteração do agendamento;
 * Aprova/Reprova o orçamento;
+* Realiza o pagamento;
 * Aprova/Reprova o teste;
-* Faz o pagamento;
-* Avalia o chamado.
-
+***
 # Consultor N1
 * Recebe o chamado;
 * Analisa o chamado;
@@ -21,3 +19,4 @@
 # Consultor N2
 * Recebe as informações técnicas;
 * Atua sobre o chamado.
+* Realiza correções 
