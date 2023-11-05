@@ -12,3 +12,8 @@
 4. O sistema valida as informações que o cliente digitou;
 5. Cliente tem acesso as funções do aplicativo.
 ***
+## <strong>Fluxo Alternativo</strong>
+Não há fluxo alternativo.
+***
+## <strong>Fluxo de Exceção</strong>
+1. A partir do passo 3, as informações digitadas pelo cliente podem estar inválidas e dessa forma o cliente não consegue acessar as funções do aplicativo
