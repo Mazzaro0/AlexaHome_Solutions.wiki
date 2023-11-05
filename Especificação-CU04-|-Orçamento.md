@@ -1,4 +1,4 @@
-|  | CDU04 - Orçamento |
+|  | CU04 - Orçamento |
 | --- | --- |
 | Atores | Cliente e Consultor N1|
 | Função | Realizar o envio do orçamento após análise da ação que será necessária no chamado |
