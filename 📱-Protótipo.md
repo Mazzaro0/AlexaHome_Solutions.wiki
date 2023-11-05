@@ -1,2 +1,2 @@
-# Inicío 
+**# Inicío - Cliente**
 ![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/Image/App/Inicio.png)
