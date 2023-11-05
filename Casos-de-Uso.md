@@ -1,1 +1,1 @@
-![Casos de uso](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/CasosdeUso.png)
+![Casos de uso](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/Caso%20de%20Uso/CasosdeUso.png)
