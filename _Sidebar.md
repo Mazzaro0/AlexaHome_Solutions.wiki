@@ -14,7 +14,7 @@
     + [🏷️Especificação CDU05 | Tarefa](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especifica%C3%A7%C3%A3o-CDU05-%7C-Pagamento)
     + [🏷️Especificação CDU06 | Correção](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especifica%C3%A7%C3%A3o-CDU06-%7C-Corre%C3%A7%C3%A3o)
 ***
-+ [Diagrama de Domínio]
++ [📃 Diagrama de Domínio](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Casos-de-Uso)]
 ***
 + [🤝 Team](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/%F0%9F%A4%9D%E2%80%8B-Team)
 ***
