@@ -1,4 +1,4 @@
-|  | CU02 - Logar |
+|  | CU03 - Chamado |
 | --- | --- |
 | Atores | Cliente |
 | Função |  |
