@@ -12,7 +12,7 @@
 + [🏷️Especificação CU03 | Chamado](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especifica%C3%A7%C3%A3o-CDU03-%7C-Abre-um-Chamado)
 + [🏷️Especificação CU04 | Orçamento](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especifica%C3%A7%C3%A3o-CDU04-%7C-Or%C3%A7amento)
 + [🏷️Especificação CU05 | Pagamento](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especifica%C3%A7%C3%A3o-CDU05-%7C-Pagamento)
-+ [🏷️Especificação CU06 | Recebe a tarefa](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especifica%C3%A7%C3%A3o-CDU06-%7C-Corre%C3%A7%C3%A3o)
++ [🏷️Especificação CU06 | Recebe a tarefa](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especificação-CDU06-%7C-Recebe-a-tarefa)
 + [🏷️Especificação CU07 | Correção](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especificação-CDU07-%7C-Correção)
 ***
 + [📃 Diagrama de Domínio](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Diagrama-de-Dom%C3%ADnio)
