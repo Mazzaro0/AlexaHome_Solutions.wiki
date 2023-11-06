@@ -17,3 +17,5 @@
 Não há fluxo alternativo.
 ***
 ## <strong>Fluxo de Exceção</strong>
+1.	A partir do passo 4, o sistema pode identificar informações inválidas no formulário preenchido, solicitando a alteração do Cliente.
+2.	A partir do passo 5, o sistema pode não enviar o chamado para o Consultor N1 e apresenta uma tela de erro ao Cliente
