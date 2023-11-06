@@ -1,1 +1,16 @@
-Teste
+|  | CU07 - Correção|
+| --- | --- |
+| Atores | |
+| Função | |
+| Pré-Condições | |
+| Pós-Condições | |
+***
+## <strong>Fluxo Principal</strong>
+
+***
+## <strong>Fluxo Alternativo</strong>
+Não há fluxo alternativo.
+***
+## <strong>Fluxo de Exceção</strong>
+
+
