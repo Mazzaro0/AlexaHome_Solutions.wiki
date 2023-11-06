@@ -1,9 +1,9 @@
 |  | CU03 - Chamado |
 | --- | --- |
 | Atores | Cliente |
-| Função |  |
-| Pré-Condições |  |
-| Pós-Condições |  |
+| Função | Cliente abre um chamado para que o Consultor N1 analise.|
+| Pré-Condições | Cliente estar logado no aplicativo. |
+| Pós-Condições | Envia o chamado para o Consultor N1 analisar. |
 ***
 ## <strong>Fluxo Principal</strong>
 
