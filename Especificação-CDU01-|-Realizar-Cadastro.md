@@ -1,19 +1,17 @@
-|  | CU02 - Logar |
+|  | CU01 - Cadastro |
 | --- | --- |
 | Atores | Cliente |
-| Função | Realizar o login no aplicativo da AlexaHome Solution para que seja possível abrir um chamado para atendimento |
-| Pré-Condições | Cliente estar cadastrado no aplicativo |
-| Pós-Condições | Permite que o cliente abra um chamado solicitando atendimento |
+| Função | Usuário inserir suas informações que são solicitadas no aba de cadastro, para que tenha acesso total do sistema e para que o consultor tenha as informações necessárias para todo o processo do pedido do cliente. |
+| Pré-Condições | O cliente necessita estar na aba de cadastro do aplicativo ou site |
+| Pós-Condições | As informações são salvas no banco de dados da AlexaHome Solutions. |
 ***
 ## <strong>Fluxo Principal</strong>
-1. Cliente clica em Logar;
-2. O sistema abre para uma tela solicitando que o cliente informe seu login e senha ;
-3. Cliente informa seu login e sua senha de acesso;
-4. O sistema valida as informações que o cliente digitou;
-5. Cliente tem acesso as funções do aplicativo.
+1. Cliente clica na aba de cadastro/login
+2. Cliente clica na opção “criar conta”
+3. Cliente insere suas informações como Nome, Endereço, Senha, Email, Telefone, CPF e Dados Bancarios.
 ***
 ## <strong>Fluxo Alternativo</strong>
-Não há fluxo alternativo.
+1. Entra na aba de cadastro direto por algum link.
 ***
 ## <strong>Fluxo de Exceção</strong>
-1. A partir do passo 3, as informações digitadas pelo cliente podem estar inválidas e dessa forma o cliente não consegue acessar as funções do aplicativo
+1. Na hora do cadastro, o e-mail do cliente pode já estar cadastrado.
