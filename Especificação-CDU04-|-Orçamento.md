@@ -1,9 +1,7 @@
 |  | CU04 - Orçamento |
 | --- | --- |
 | Atores | Cliente e Consultor N1 |
-| Função 
-| 
-Realizar o envio do orçamento após análise da ação que será necessária no chamado|
+| Função | Realizar o envio do orçamento após análise da ação que será necessária no chamado |
 | Pré-Condições | Agendamento esteja concluído |
 | Pós-Condições | Cliente aceita ou recusa o orçamento |
 ***
