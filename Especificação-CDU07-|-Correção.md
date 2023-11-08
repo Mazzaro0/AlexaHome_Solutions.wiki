@@ -1,4 +1,4 @@
-|  | CU07 - Correção |
+|  | CDU07 - Correção |
 | --- | --- |
 | Atores | Cliente e Consultor N2 |
 | Função | Caso o usuário não tenha gostado de algum detalhe após a instalação do projeto, ele pode solicitar a correção pelo próprio aplicativo. Assim agendando uma visita à sua casa para esta correção. |
