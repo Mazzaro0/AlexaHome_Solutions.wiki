@@ -1,4 +1,4 @@
-|  | CU06 - Recebe a tarefa |
+|  | CDU06 - Recebe a tarefa |
 | --- | --- |
 | Atores | Consultor N1, Consultor N2 |
 | Função | Notificar consultor N2 sobre nova tarefa. |
