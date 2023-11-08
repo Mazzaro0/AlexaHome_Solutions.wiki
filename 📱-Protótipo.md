@@ -1,7 +1,7 @@
 # Início - Cliente
 ![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/Image/App/Inicio.png)
 ***
-# Cadastro de Usuário
+# Cadastro do Cliente
 ![](https://github.com/Mazzaro0/AlexaHome_Solutions/blob/main/Image/App/Cadastro.png)
 ***
 # Menu
