@@ -1,4 +1,4 @@
-|  | CU01 - Cadastro |
+|  | CDU01 - Cadastro |
 | --- | --- |
 | Atores | Cliente |
 | Função | Usuário inserir suas informações que são solicitadas no aba de cadastro, para que tenha acesso total do sistema e para que o consultor tenha as informações necessárias para todo o processo do pedido do cliente. |
