@@ -1,4 +1,4 @@
-|  | CU03 - Chamado |
+|  | CDU03 - Chamado |
 | --- | --- |
 | Atores | Cliente |
 | Função | Cliente abre um chamado para que o Consultor N1 analise.|
