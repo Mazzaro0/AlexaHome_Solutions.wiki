@@ -1,4 +1,4 @@
-|  | CU05 - Pagamento |
+|  | CDU05 - Pagamento |
 | --- | --- |
 | Atores | Cliente |
 | Função | O cliente realizar o pagamento para a conta da AlexaHome Solutions, podendo ser por PIX, Cartão de Crédito ou Boleto |
