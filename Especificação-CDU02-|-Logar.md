@@ -1,4 +1,4 @@
-|  | CU02 - Logar |
+|  | CDU02 - Logar |
 | --- | --- |
 | Atores | Cliente |
 | Função | Realizar o login no aplicativo da AlexaHome Solution para que seja possível abrir um chamado para atendimento |
