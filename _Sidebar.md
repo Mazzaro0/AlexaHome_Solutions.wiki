@@ -17,6 +17,8 @@
 ***
 + [📃 Diagrama de Domínio](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Diagrama-de-Dom%C3%ADnio)
 ***
++ [Modelo de Arquitetura](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Modelo-de-Arquitetura)
+***
 + [🤝 Team](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/%F0%9F%A4%9D%E2%80%8B-Team)
 ***
 
