@@ -16,6 +16,7 @@
 + [🏷️Especificação CDU07 | Correção](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Especificação-CDU07-%7C-Correção)
 ***
 + [📃 Diagrama de Domínio](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Diagrama-de-Dom%C3%ADnio)
++ [📃 Modelos](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Modelos)
 ***
 + [👷 Modelo de Arquitetura](https://github.com/Mazzaro0/AlexaHome_Solutions/wiki/Modelo-de-Arquitetura)
 ***
